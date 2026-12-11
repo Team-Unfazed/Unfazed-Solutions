@@ -203,6 +203,10 @@ export function EnquiryModal({ open, onClose }: EnquiryModalProps) {
             role="dialog"
             aria-modal="true"
             aria-labelledby="enquiry-title"
+            // Lenis is stopped while a dialog is open and swallows wheel and
+            // touch events unless they come from inside this attribute, so
+            // without it the panel cannot be scrolled to its last fields.
+            data-lenis-prevent
             className="relative max-h-[92svh] w-full max-w-[46rem] overflow-y-auto overscroll-contain rounded-t-[22px] border border-[color:var(--color-bg-accent)]/70 bg-[color:var(--color-card)] sm:rounded-[22px]"
             initial={{ y: 40, opacity: 0, scale: 0.985 }}
             animate={{ y: 0, opacity: 1, scale: 1 }}

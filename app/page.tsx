@@ -7,7 +7,7 @@ import { CapabilityMarquee } from "@/components/marquee/CapabilityMarquee";
 import { CredibilitySection } from "@/components/credibility/CredibilitySection";
 import { WorkSection } from "@/components/work/WorkSection";
 import { FoundersSection } from "@/components/founders/FoundersSection";
-import { TestimonialsSection } from "@/components/testimonials/TestimonialsSection";
+import { ClientsSection } from "@/components/clients/ClientsSection";
 import { ContactSection } from "@/components/contact/ContactSection";
 import { Footer } from "@/components/footer/Footer";
 
@@ -23,7 +23,7 @@ export default function HomePage() {
           <CredibilitySection />
           <WorkSection />
           <FoundersSection />
-          <TestimonialsSection />
+          <ClientsSection />
           <ContactSection />
         </main>
         <Footer />

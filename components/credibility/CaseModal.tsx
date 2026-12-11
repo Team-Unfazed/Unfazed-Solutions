@@ -58,6 +58,10 @@ export function CaseModal({ study, onClose }: CaseModalProps) {
             role="dialog"
             aria-modal="true"
             aria-labelledby="case-title"
+            // Lenis is stopped while a dialog is open and swallows wheel and
+            // touch events unless they come from inside this attribute, so
+            // without it the panel cannot be scrolled to its last fields.
+            data-lenis-prevent
             className="relative max-h-[92svh] w-full max-w-[64rem] overflow-y-auto overscroll-contain rounded-t-[22px] border border-[color:var(--color-bg-accent)]/70 bg-[color:var(--color-card)] sm:rounded-[22px]"
             initial={{ y: 40, opacity: 0, scale: 0.985 }}
             animate={{ y: 0, opacity: 1, scale: 1 }}

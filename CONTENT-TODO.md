@@ -4,6 +4,11 @@ Everything below is in `lib/constants.ts` unless stated otherwise.
 
 ## 1. Testimonials — written by me, not by clients
 
+**No longer on the page.** The home page now shows `ClientsSection`, which
+lists the four current clients from `CLIENTS` by name with the services we
+provide. `TESTIMONIALS` and `components/testimonials/` are kept only so real
+quotes can go back in once a client approves one.
+
 `TESTIMONIALS` contains four quotes I wrote. They are attributed by role and
 sector ("Founder — D2C skincare brand, Mumbai") rather than to named people, so
 nothing on the page claims a specific person said something they did not. They
@@ -40,8 +45,9 @@ claimed. Have each founder read their own paragraph and correct it.
 
 ## 4. Social links
 
-`components/footer/Footer.tsx` — the LinkedIn, GitHub and Instagram entries
-point at `#`. Add the real URLs or remove the rows.
+`components/footer/Footer.tsx` — GitHub and Instagram have real URLs. The
+LinkedIn row pointed at `#` and has been removed; add it back with the real
+company page URL when there is one.
 
 ## 5. Hero copy
 
