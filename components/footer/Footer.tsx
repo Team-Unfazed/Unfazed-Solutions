@@ -15,7 +15,6 @@ const COLUMNS = [
     heading: "Elsewhere",
     items: [
       { label: "Email", href: `mailto:${SITE.email}` },
-      { label: "LinkedIn", href: "#" },
       { label: "GitHub", href: "https://github.com/Team-Unfazed" },
       { label: "Instagram", href: "https://www.instagram.com/unfazedsolutions/" },
     ],

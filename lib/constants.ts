@@ -5,6 +5,7 @@ import type {
   Service,
   Stat,
   Testimonial,
+  Client,
   WorkItem,
 } from "./types";
 
@@ -425,6 +426,50 @@ export const FOUNDERS: Founder[] = [
    Clients are described by sector and role rather than named. Swap in real,
    attributed quotes once you have written permission to use them.
    -------------------------------------------------------------------------- */
+
+/**
+ * Current clients, as the founders listed them. Names and services only: no
+ * logos, figures or quotes until a client supplies or approves them.
+ */
+export const CLIENTS: Client[] = [
+  {
+    id: "shri-sidhanath",
+    name: "Shri Sidhanath Constructions & Real Estate Consultant",
+    business: "Construction and real estate",
+    city: "Panvel",
+    services: [
+      "Website",
+      "SEO, AEO and GEO",
+      "AI calling agent, inbound and outbound",
+      "WhatsApp agent",
+    ],
+    url: "https://www.shrisidhanath.com",
+  },
+  {
+    id: "rova-jewels",
+    name: "Rova Jewels",
+    business: "Jewellery",
+    city: null,
+    services: ["E-commerce website"],
+    url: null,
+  },
+  {
+    id: "legendary-automotives",
+    name: "Legendary Automotives",
+    business: "Pre-owned car dealer",
+    city: "Kamothe",
+    services: ["SEO", "Marketing"],
+    url: null,
+  },
+  {
+    id: "lamore",
+    name: "L’amore",
+    business: "Authentic Italian pizza café",
+    city: "Belapur",
+    services: ["Marketing", "SEO"],
+    url: null,
+  },
+];
 
 export const TESTIMONIALS: Testimonial[] = [
   {

@@ -73,6 +73,19 @@ export interface CaseStudy {
   sourceUrl: string;
 }
 
+/** A client Unfazed is working for now, named with their agreement to be listed. */
+export interface Client {
+  id: string;
+  name: string;
+  /** What the business is, in a few words. */
+  business: string;
+  city: string | null;
+  /** What Unfazed does for them, one entry per service. */
+  services: string[];
+  /** Public site we built or run for them, only once it is live. */
+  url: string | null;
+}
+
 export interface Testimonial {
   id: string;
   quote: string;
